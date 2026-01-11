@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WELCOME TO AMAZON GAS SUPPLIES</title>
+
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background: #f4f4f4;
+} 
+
+ header {
+background: #2c3e50;
+color: white;
+padding: 20px;
+text-align: center;
+}
+
+  nav {
+background: #34495e;
+padding: 10px;
+text-align: center;
+}
+
+ nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-weight: bold;
+}
+
+ nav a:hover {
+text-decoration: underline;
+ }
+
+ section {
+padding: 20px;
+    }
+
+ .card {
+ background: white;
+ padding: 15px;
+ margin: 15px 0;
+ border-radius: 5px;
+ box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+ .gallery {
+ display: flex;
+ gap: 15px;
+ flex-wrap: wrap;
+ justify-content: center;
+    }
+
+  .gallery img {
+ width: 100%;
+ max-width: 400px;
+ border-radius: 8px;
+ box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+
+ button {
+padding: 10px 15px;
+background: #27ae60;
+color: white;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+    }
+
+ button:hover {
+background: #219150;
+    }
+
+footer {
+ background: #2c3e50;
+ color: white;
+ text-align: center;
+ padding: 10px;
+ margin-top: 30px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>WELCOME TO AMAZON GAS SUPPLIES</h1>
+    <p>Free Delivery Services</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section>
+
+<div class="card">
+        <h2>About Us</h2>
+        <p>
+            Deals in all types of cooking gas, regulators, grills,
+            hose pipes and accessories. Reliable and affordable gas supply.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Our Gas Products</h2>
+
+        <div class="gallery">
+            <!-- IMAGE 1 -->
+            <img src="C:\Users\lenovo\Pictures\Saved Pictures\WhatsApp Image 2026-01-11 at 08.46.23.jpeg"
+            " alt="online">
+
+            <!-- IMAGE 2 -->
+            <img src="C:\Users\lenovo\Pictures\Saved Pictures\WhatsApp Image 2026-01-11 at 08.46.24.jpeg"
+            alt="Online">
+           <iframe width="560" heght="315" src="C:\Users\lenovo\Downloads\Video\gas videos.mp4" frameborder="0" allowfullscreen><</iframe>
+</iframe>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Click the Button</h2>
+        <button onclick="showMessage()">Click Me</button>
+        <p id="message"></p>
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Amazon Gas Supplies | Created by Evans</p>
+</footer>
+
+<script>
+    function showMessage() {
+        document.getElementById("message").innerHTML =
+        "we hope you enjoyed our services! Welcome to Amazon Gas Supplies.";
+    }
+</script>
+
+</body>
+</html>
